@@ -10,21 +10,21 @@
 <h2>📖 Disciplinas de Estudo </h2>
 
 ### [3sem]
-### [🏥 Computação em Nuvem](https://github.com/adonissilver/Estrutura-e-Organizacao-do-Sistema-Unico-de-Saude)
+### [🏥 Computação em Nuvem](https://github.com/adonissilver/computacao-em-nuvem)
 
-### [🌐 Desenvolvimento Ágil de Software](https://adonissilver.github.io/Aplicacoes-Web/index.html)
+### [🌐 Desenvolvimento Ágil de Software](https://github.com/adonissilver/desenvolvimento-agil-de-software)
 
-### [🗄️ Desenvolvimento Back-end](https://github.com/adonissilver/Banco-de-Dados-Nao-Relacionais)
+### [🗄️ Desenvolvimento Back-end](https://github.com/adonissilver/Desenvolvimento-Back-end)
 
-### [🧮 Estruturas de Dados](https://github.com/adonissilver/Desenvolvimento-de-Algoritmos)
+### [🧮 Estruturas de Dados](https://github.com/adonissilver/estrutura-de-dados/)
 
-### [⚙️ Optativa I](https://github.com/adonissilver/Engenharia-de-Software)
+### [⚙️ Optativa I](https://github.com/adonissilver/optativa-I)
 
-### [💻 Técnicas de Programação e UX](https://github.com/adonissilver/poo_2n)
+### [💻 Técnicas de Programação e UX](https://github.com/adonissilver/tecnicas-de-programacao-e-ux)
 
-### [📢 Atividades de Extensão III](https://github.com/adonissilver/Atividades-de-Extensao-II)
+### [📢 Atividades de Extensão III](https://github.com/adonissilver/atividades-de-extensao-III)
 
-### [🚀 Projeto Integrador de Competências II](https://github.com/isaacjesusjj/PIC)
+### [🚀 Projeto Integrador de Competências II](https://github.com/adonissilver/projeto-integrador-de-competencias-II)
 
 
 
