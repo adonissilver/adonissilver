@@ -7,6 +7,30 @@
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/adonissilver/adonissilver/output/pacman-contribution-graph.svg">
 </picture>
 
+<h2>📖 Disciplinas de Estudo </h2>
+
+### [3sem]
+### [🏥 Computação em Nuvem](https://github.com/adonissilver/Estrutura-e-Organizacao-do-Sistema-Unico-de-Saude)
+
+### [🌐 Desenvolvimento Ágil de Software](https://adonissilver.github.io/Aplicacoes-Web/index.html)
+
+### [🗄️ Desenvolvimento Back-end](https://github.com/adonissilver/Banco-de-Dados-Nao-Relacionais)
+
+### [🧮 Estruturas de Dados](https://github.com/adonissilver/Desenvolvimento-de-Algoritmos)
+
+### [⚙️ Optativa I](https://github.com/adonissilver/Engenharia-de-Software)
+
+### [💻 Técnicas de Programação e UX](https://github.com/adonissilver/poo_2n)
+
+### [📢 Atividades de Extensão III](https://github.com/adonissilver/Atividades-de-Extensao-II)
+
+### [🚀 Projeto Integrador de Competências II](https://github.com/isaacjesusjj/PIC)
+
+
+
+
+
+
 
 <h2>📖 Disciplinas de Estudo </h2>
 
